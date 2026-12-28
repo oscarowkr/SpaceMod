@@ -28,7 +28,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8fb4ff;outline-offset:4
 video{width:100%;height:auto;aspect-ratio:16/9;background:#000}
 .world{margin-top:clamp(56px,9vw,130px)}
 .world>img{width:100%;height:min(108vw,78svh);object-fit:cover;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
-.moon>img{object-position:58% 50%}.mars>img{object-position:33% 50%}.io>img{object-position:30% 50%}.buggy>img{object-position:51% 50%}
+.moon>img{object-position:58% 50%}.mars>img{object-position:33% 50%}.io>img{object-position:30% 50%}.mercury>img{object-position:78% 50%}.venus>img{object-position:23% 50%}.bennu>img{object-position:50% 50%}.buggy>img{object-position:51% 50%}
 .world .wrap{position:relative;margin-top:clamp(-120px,-9vw,-52px)}
 h2.neon{width:min(100%,calc(var(--w)*var(--k,.62)*1px));margin-left:-10px}
 @media(min-width:760px){h2.neon{--k:1.15}}
