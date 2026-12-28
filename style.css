@@ -54,3 +54,4 @@ footer{padding-block:28px max(40px,env(safe-area-inset-bottom));color:#8d8c92;fo
 @media(min-aspect-ratio:1/1){.hero picture img{height:100%}.hero{justify-content:space-between}h1.neon{width:min(39vw,72svh);margin:0 0 0 -8px}.hero::after{background:linear-gradient(transparent,rgba(5,5,7,.72) 70%,var(--bg));height:38%}}
 @media(min-width:820px){.cols{grid-template-columns:1.5fr 1fr;gap:60px}.split{grid-template-columns:1fr 1.5fr;gap:60px}.world>img{height:min(56vw,86svh)}}
 @media(prefers-reduced-motion:reduce){.aura{animation:none}html{scroll-behavior:auto}}
+@media(min-aspect-ratio:3/5) and (max-aspect-ratio:999/1000){.hero picture img{object-position:50% 35%}}
